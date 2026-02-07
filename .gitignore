@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models (DO NOT PUSH)
+models/
+training/models/
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
